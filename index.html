@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#151f2a">
+<title>App Review</title>
+<meta name="description" content="AI can build an app in minutes. You’re the only human left reviewing them all.">
+<meta property="og:title" content="App Review">
+<meta property="og:description" content="AI can build an app in minutes. You’re the only human left reviewing them all.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main>
+  <canvas id="scene" aria-label="App Review. Swipe left to reject or right to approve. You can also use the arrow keys or tap the stamps."></canvas>
+  <div id="announcement" class="sr" role="status"></div>
+  <div id="hud" hidden>
+    <header>
+      <h1><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#ffbf4b"/><path fill="#17212c" d="M14 11a6 6 0 1 1 12 0l-3 7h7l2 6H8l2-6h7zM8 27h24v4H8z"/></svg><span>App Review</span></h1>
+      <div id="day"></div>
+      <aside>
+        <div id="stats">
+          <div class="streak" title="Current streak"><svg viewBox="0 0 24 24"><path d="M13 1L3 14h8l-1 9 11-14h-9z"/></svg><span id="streak">0</span></div>
+          <div id="strikes"><i></i><i></i><i></i></div>
+          <div class="timer"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span id="time"></span></div>
+        </div>
+        <button id="sound" aria-label="Sound" aria-pressed="true">
+          <svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor"/><path class="on" d="M16 9q3 3 0 6 M19 6q6 6 0 12"/><path class="off" d="M16 10l5 5m-5 0 5-5"/></svg>
+        </button>
+      </aside>
+    </header>
+    <div id="book">
+      <div class="book-title"><strong>Rulebook</strong><span id="bookDay"></span></div>
+      <ul id="rules"></ul>
+      <div id="goal"></div>
+      <div id="deadline" hidden><div></div></div>
+    </div>
+    <div id="feedback" role="status"></div>
+    <div id="celebrate" hidden>Shift cleared!</div>
+    <div id="card" role="dialog" aria-labelledby="heading" hidden>
+      <section>
+        <div class="clip"></div>
+        <div class="card-top"><span id="chapter"></span><span id="duration"></span></div>
+        <h2 id="heading"></h2>
+        <div id="brief">
+          <p id="policy"></p>
+          <p id="instructions"></p>
+          <div id="controls"><span>← Reject</span><small>Swipe or use arrows</small><span>Approve →</span></div>
+        </div>
+        <div id="report">
+          <p id="outcome"></p>
+          <div class="results"><span><b id="accuracy"></b>Accuracy</span><span><b id="best"></b>Best streak</span></div>
+          <p id="scoreText" hidden></p>
+        </div>
+        <div id="actions">
+          <button id="primary"></button>
+          <button id="restart">Start Monday</button>
+          <button id="copy">Copy picture</button>
+          <button id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.2 2.3h3.3l-7.2 8.2 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.7l7.7-8.8L1.3 2.3h6.8l4.7 6.2zm-1.2 17.5h1.8L7.1 4.1H5.1z"/></svg>Share on X</button>
+        </div>
+        <div id="copyStatus" role="status"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<script src="vendor/three.js"></script>
+<script src="catalog.js"></script>
+<script src="submissions.js"></script>
+<script src="shifts.js"></script>
+<script src="artwork.js"></script>
+<script src="timeline.js"></script>
+<script src="office.js"></script>
+<script src="reviewer.js"></script>
+<script src="sign.js"></script>
+<script src="desk.js"></script>
+<script src="backlog.js"></script>
+<script src="sound.js"></script>
+<script src="share.js"></script>
+<script src="game.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
